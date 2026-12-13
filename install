@@ -385,6 +385,12 @@ ssh_Makefile_after() {
         ! [ -e .ssh/config ] || mv -iv .ssh/config .ssh/config.orig
         make -C .ssh enable
     fi
+    # post-quantum KEX only where ssh knows it, as older ones reject the whole config
+    if ssh -Q kex | grep -qx mlkem768x25519-sha256; then
+        make -C .ssh enable C=01-pq-hybrid-kex
+    else
+        rm -f .ssh/config.enabled/01-pq-hybrid-kex
+    fi
     # generate .ssh/config
     make -C .ssh config
 }
