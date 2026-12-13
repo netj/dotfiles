@@ -58,6 +58,8 @@ brew "gh"
 brew "git"
 # Syntax-highlighting pager for git and diff output
 brew "git-delta"
+# Git diff pager based on delta but with a file tree
+brew "diffnav"
 # Small git utilities
 brew "git-extras"
 # Tcl/Tk UI for the git revision control system
