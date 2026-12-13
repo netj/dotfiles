@@ -302,6 +302,9 @@ git_excludesfile_after() {
 }
 install .git-excludesfile
 
+# my personal instructions for Claude Code (private ones stay in ~/.claude/rules/private.md)
+install .claude/rules/never-ending-things-of-netj.md
+
 # See: https://dandavison.github.io/delta/configuration.html
 if has delta; then
     git config --global --replace-all core.pager delta
