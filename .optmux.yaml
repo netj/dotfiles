@@ -12,7 +12,7 @@
 
     C-M-d: git diff origin/HEAD... | diffnav -u
 
-    C-M-k: ezgitprunegone
+    C-M-p: ezgitprunegone
 
     # C-M-e:
     #   command: |
