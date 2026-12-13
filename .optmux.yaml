@@ -1,10 +1,7 @@
 # for https://github.com/netj/optmux
-# (the extrakto plugin and C-M-x are bundled with optmux now, so they're no longer repeated here)
 +optmux:
   +tmux_config:
     # my TMUX config deviating from default
-    massive-multi-tasking-pain-killers: |
-      set -g renumber-windows on
     basics: |
       set -g history-limit 10000000
       set -g status-keys vi
@@ -13,10 +10,8 @@
   +shortcuts:
     C-M-n: open -a Terminal .
 
-    C-M-w:
-      +command: ezgithubopen
-      +detached: true
-      +float_window: true
+    C-M-d: git diff origin/HEAD... | diffnav -u
+
     C-M-k: ezgitprunegone
 
     # C-M-e:
