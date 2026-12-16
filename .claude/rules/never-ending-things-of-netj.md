@@ -8,6 +8,7 @@
 # Shell and tools
 
 - **Never a bare `tmux kill-server`,** or any state-changing `tmux` command without `-S <private socket>` or `-L <name>`: your shell may run inside my live tmux, and `$TMUX` wins over `TMUX_TMPDIR`. For experiments, `env -u TMUX -u TMUX_PANE tmux -S "$sock" ...` on every call, cleanup included.
+- **Commands I run by hand are inline code spans, one command per span, starting with `! ` (my `!` mode).** My optmux extracts these spans from the pane, so put each one in single backticks, not a fenced block, on a single unwrapped line: a command split across lines pastes as separate commands, and a quote left open by the split fails with `unexpected EOF`.
 - If `git` over SSH fails with "Permission denied (publickey)", `$SSH_AUTH_SOCK` may be stale. Run that one command over HTTPS with `gh`'s login (`git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push https://github.com/OWNER/REPO.git ...`) and leave the remote config alone.
 
 # This file
