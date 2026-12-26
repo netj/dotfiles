@@ -230,16 +230,8 @@ cask "papers"
 # cask "pixel-check"
 # # Quick Look plugin for mobile apps and provisioning profiles
 cask "provisionql"
-# Quick Look plug-in that renders source code with syntax highlighting
-cask "qlcolorcode"
 # Quick Look generator for Markdown files
 cask "qlmarkdown"
-# Quick Look plugin to view patch files
-cask "qlprettypatch"
-# Quick Look plugin for CSV files
-cask "quicklook-csv"
-# Quick Look plugin for JSON files
-cask "quicklook-json"
 # Thumbnails, static previews, cover art and metadata for video files
 cask "quicklook-video"
 # PDF reader and note-taking application
@@ -250,12 +242,12 @@ cask "soundsource"
 cask "subtools"
 # Application for inspecting installer packages
 cask "suspicious-package"
+# Quick Look extension for source files
+cask "syntax-highlight"
 # Helper application for Things
 cask "thingsmacsandboxhelper"
 # Open-source BitTorrent client
 cask "transmission"
-# Quick Look plugin for webp files
-cask "webpquicklook"
 # View output from scripts in the menu bar
 cask "xbar"
 # Open-source version of the X.Org X Window System
