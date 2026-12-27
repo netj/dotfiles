@@ -356,6 +356,10 @@ fi
 
 fi
 
+# preferences in Claude Code's settings.json, which it rewrites itself, so no symlink
+! has jq ||
+"$DotfilesRoot"/claude-settings.tool
+
 if has lazygit; then
 case $(uname) in
     Darwin) install Library/"Application Support"/lazygit/config.yml .config/lazygit/config.yml ;;
